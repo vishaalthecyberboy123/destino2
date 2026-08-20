@@ -34,7 +34,7 @@ pipeline {
                 sh '''
                     docker run -d \
                     --name demo-ci-container \
-                    -p 8080:80 \
+                    -p 8081:80 \
                     demo-ci-app:latest
                 '''
             }
